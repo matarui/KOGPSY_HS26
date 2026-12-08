@@ -38,7 +38,7 @@ Sessions take place Tuesdays, 10.15-11.45, Pharmazentrum, Hörsaal 1.
 | 6 | 17.11.2026 | Session 6: Language | [pdf](presentations/KOGPSY_session6.pdf) |
 | 7 | 24.11.2026 | Session 7: Memory | [pdf](presentations/KOGPSY_session7.pdf) |
 | 8 | 01.02.2026 | Session 8: Consciousness | [pdf](presentations/KOGPSY_session8.pdf) |
-| 9 | 08.12.2026 | Session 9: Applications | [pdf](index.html) |
+| 9 | 08.12.2026 | Session 9: Applications | [pdf](presentations/KOGPSY_session9.pdf) |
 |10 | 15.12.2026 | Session 10: Wrap-up and Q&A | [pdf](index.html) |
 :::
 
